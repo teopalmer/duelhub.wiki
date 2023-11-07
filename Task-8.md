@@ -6,7 +6,7 @@ Problem A. Key Word in Context (KWIC)
 | Method      | Author | Algorithm change | Change in data representation | Additional functionality | Performance | Reuse  |
 | ----------- | ------ | ------------------- |-------------------- | ------------------------ | ----------- | ------ |
 |    ADT      | Sadulaeva Teona     | ➖ | ➕ | ➖ | ➕ | ➕ |
-| Shared Data   | Lyudmila Rezunik        |
+| Shared Data   | Lyudmila Rezunik        | ➕ | ➖ | ➕ | ➕ | ➖ |
 
 
 Problem B. Eight Queens (8Q)
@@ -17,4 +17,4 @@ Problem B. Eight Queens (8Q)
 | Method      | Author | Algorithm change | Change in data representation | Additional functionality | Performance | Reuse  |
 | ----------- | ------ | ------------------- |-------------------- | ------------------------ | ----------- | ------ |
 | Pipes and Filters | Sadulaeva Teona     | ➖ | ➖ | ➕ | ➖ | ➕ |
-| Event-driven  | Lyudmila Rezunik        |
+| Event-driven  | Lyudmila Rezunik        | ➕ | ➖ | ➕ | ➕ | ➖ |
